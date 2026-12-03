@@ -107,16 +107,7 @@ The near-perfect random-split score is overly optimistic. Grouping by source IP 
 - The UNSW test file used here has 78,277 rows (the standard file has 82,332) and appears truncated.
 - The advanced techniques (SMOTE, Focal Loss, GAN, metric learning, hybrid model, SHAP, t-SNE) were applied to UNSW-NB15 only. BoT-IoT uses LightGBM with class weights.
 
-## Team
 
-| Name | Role |
-|---|---|
-| (add member 1) | |
-| (add member 2) | |
-| (add member 3) | |
-| (add member 4) | |
-| (add member 5) | |
-| (add member 6) | |
 
 ## AI usage disclosure
 
