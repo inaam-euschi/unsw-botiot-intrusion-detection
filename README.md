@@ -32,7 +32,7 @@ The datasets are **not** stored in this repository (BoT-IoT files are 180–270 
 | UNSW-NB15 | `UNSW_NB15_training-set.csv`, `UNSW_NB15_testing-set.csv` | `attack_cat` (10 classes) |
 | BoT-IoT (5% subset) | `UNSW_2018_IoT_Botnet_Full5pc_1..4.csv` | `category` (5 classes) |
 
-## How to run
+## Running procedure:
 
 1. Clone the repository and place the datasets as described in `data/README.md`.
 2. Install the libraries:
@@ -109,6 +109,3 @@ The near-perfect random-split score is overly optimistic. Grouping by source IP 
 
 
 
-## AI usage disclosure
-
-Code was written with the assistance of AI tools (Z.ai and Claude by Anthropic). All model results were computed on the actual datasets. Article figures come from Maoudj & Belghiat (2025).
